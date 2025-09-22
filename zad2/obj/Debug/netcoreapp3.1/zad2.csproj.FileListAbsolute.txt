@@ -1,0 +1,13 @@
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/bin/Debug/netcoreapp3.1/zad2
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/bin/Debug/netcoreapp3.1/zad2.deps.json
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/bin/Debug/netcoreapp3.1/zad2.runtimeconfig.json
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/bin/Debug/netcoreapp3.1/zad2.runtimeconfig.dev.json
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/bin/Debug/netcoreapp3.1/zad2.dll
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/bin/Debug/netcoreapp3.1/zad2.pdb
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/obj/Debug/netcoreapp3.1/zad2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/obj/Debug/netcoreapp3.1/zad2.AssemblyInfoInputs.cache
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/obj/Debug/netcoreapp3.1/zad2.AssemblyInfo.cs
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/obj/Debug/netcoreapp3.1/zad2.csproj.CoreCompileInputs.cache
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/obj/Debug/netcoreapp3.1/zad2.dll
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/obj/Debug/netcoreapp3.1/zad2.pdb
+/Users/patrykkrzemien/Downloads/Zadanie22bankwielowalutowyzzegarkiem/zad2/obj/Debug/netcoreapp3.1/zad2.genruntimeconfig.cache

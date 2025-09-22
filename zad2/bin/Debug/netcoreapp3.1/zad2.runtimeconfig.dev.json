@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "/Users/patrykkrzemien/.dotnet/store/|arch|/|tfm|",
+      "/Users/patrykkrzemien/.nuget/packages"
+    ]
+  }
+}
